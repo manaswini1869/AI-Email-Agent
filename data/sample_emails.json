@@ -1,0 +1,44 @@
+{
+  "emails": [
+    {
+      "id": "email_001",
+      "from": "alice@example.com",
+      "to": "bot@example.com",
+      "subject": "Password Reset",
+      "body": "Hi, I forgot my password. Can you help me reset it?",
+      "labels": ["support", "account"]
+    },
+    {
+      "id": "email_002",
+      "from": "marketing@shopnow.com",
+      "to": "bot@example.com",
+      "subject": "Exclusive Deals for You!",
+      "body": "Don't miss out on our weekend sale with up to 50% off.",
+      "labels": ["promotion"]
+    },
+    {
+      "id": "email_003",
+      "from": "bob@example.net",
+      "to": "bot@example.com",
+      "subject": "Invoice Attached",
+      "body": "Please find the attached invoice for this month's services.",
+      "labels": ["finance", "invoice"]
+    },
+    {
+      "id": "email_004",
+      "from": "ceo@company.com",
+      "to": "bot@example.com",
+      "subject": "Team Sync Reminder",
+      "body": "Reminder that our sync is tomorrow at 10 AM. Bring updates.",
+      "labels": ["internal", "reminder"]
+    },
+    {
+      "id": "email_005",
+      "from": "newsletter@techdigest.com",
+      "to": "bot@example.com",
+      "subject": "Weekly Tech Digest",
+      "body": "Your curated tech news for the week is here.",
+      "labels": ["newsletter", "information"]
+    }
+  ]
+}
